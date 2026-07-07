@@ -1,0 +1,17 @@
+Name: ???
+Date: 6/2/26
+Author: Alex Vu
+
+Description:
+I'm making a terminal-game in C++ that will be a choose your own adventure game
+designed around a day in my life.
+
+FILES:
+1. main.cpp - the main driver, which calls the start of the game 
+2. main.h - outlines the methods in main.cpp
+3. game.cpp - walks the user through the game
+4. game.h - outlines the methods in game.cpp
+5. options.h - class for story options and underlying data structure
+
+Thinking that we create a hardcoded hashmap of events associated with keywords,
+and each time you choose something, you get a different event
